@@ -1,5 +1,8 @@
 # 🧰 CosmosKit Airdrops
 
+[![Test](https://github.com/BlackPanthar/airdropchecker/workflows/Test/badge.svg)](https://github.com/BlackPanthar/airdropchecker/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 **Find unclaimed Cosmos airdrops in 5 seconds.**
 
 Check 50+ Cosmos chains for unclaimed airdrops with a single wallet address. Built for the Cosmos community.
