@@ -1,0 +1,47 @@
+[
+  {
+    "id": "juno-wynd",
+    "name": "Wynd Airdrop",
+    "chain": "juno",
+    "chain_id": "juno-1",
+    "contract_addr": "juno1mkw83sv6c7sjdvsaplrzc8yaes9l42p4mhy0ssuxjnyzl87c9eps7ce3m9",
+    "rpc": "juno-grpc.polkachu.com:12690",
+    "token_denom": "WYND",
+    "snapshot_date": "2023-01-01T00:00:00Z",
+    "claim_end_date": "2025-12-31T23:59:59Z",
+    "status": "active",
+    "description": "Wynd DAO governance token airdrop",
+    "website": "https://app.wynddao.com/airdrop",
+    "logo": "https://app.wynddao.com/logo.png"
+  },
+  {
+    "id": "stargaze-bad-kids",
+    "name": "Bad Kids Airdrop",
+    "chain": "stargaze",
+    "chain_id": "stargaze-1",
+    "contract_addr": "stars1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq123456",
+    "rpc": "stargaze-grpc.polkachu.com:13790",
+    "token_denom": "STARS",
+    "snapshot_date": "2023-06-01T00:00:00Z",
+    "claim_end_date": "2025-06-01T23:59:59Z",
+    "status": "active",
+    "description": "Bad Kids NFT holder airdrop",
+    "website": "https://www.stargaze.zone/",
+    "logo": "https://www.stargaze.zone/logo.png"
+  },
+  {
+    "id": "osmosis-ion",
+    "name": "ION Airdrop",
+    "chain": "osmosis",
+    "chain_id": "osmosis-1",
+    "contract_addr": "osmo1xqw2sl9zk8a6pch0csaw78n4swg5ws8t62wc5qta4gnjxfqg6v2qcs243k",
+    "rpc": "osmosis-grpc.polkachu.com:12590",
+    "token_denom": "ION",
+    "snapshot_date": "2022-03-01T00:00:00Z",
+    "claim_end_date": "2025-03-01T23:59:59Z",
+    "status": "active",
+    "description": "ION governance token airdrop",
+    "website": "https://app.osmosis.zone/",
+    "logo": "https://app.osmosis.zone/tokens/ion.png"
+  }
+]
